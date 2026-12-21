@@ -1,0 +1,1309 @@
+body, #BodyWrapper, #Body {
+	background-color: #000;
+}
+
+#BodyWrapper, #Body {
+    width: 100% !important;
+	padding: 0;
+	
+	/* removed for Responsive sponsored page
+	min-width: 970px; */
+}
+
+#RepositionBody {
+    width: 100% !important;
+}
+
+#SponsoredPage {
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-attachment: scroll;
+	
+	min-width: 320px;
+    min-height: 0px;
+	
+    width: 100%;
+    text-align: center;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+#SponsoredPageContent {
+	margin: auto;
+	position: relative;
+}
+
+/* Ads */
+
+#SponsoredPage .ad-annotations {
+	display: none !important;
+}
+#SponsoredPage .bannerAd {
+position: relative; */
+    margin: 0 auto;
+    z-index: 99;
+}
+
+#SponsoredPage .rectangleAd {
+	width: 342px;
+	margin: 0 auto;
+	position: absolute;
+    top: 122px;
+    right: 29px;
+	z-index: 98;
+}
+
+/* YouTube Video */
+.sponsored-youtube-video {
+	width: 518px;
+    height: 303px;
+    margin: auto;
+    position: relative;
+    left: 48px;
+    top: 34px;
+}
+
+/* About Section */
+.sponsored-product-text {
+	height: auto;
+	width: 100%;
+	position: relative;
+	top: 0px;
+	
+	left: 0px;
+	right: 0px;
+	
+	color: black;
+	font-size: 16px;
+	font-family: Source Sans Pro;
+	line-height: 1.5em;
+	
+	display: block;
+
+	padding-top: 5px;
+    padding-left: 15px;
+    padding-right: 35px;
+	padding-bottom: 1px;
+
+	/* Kids Choice Awardsl */
+	max-width: 816px;
+	left: -12px;
+	
+	margin-top: 40px;
+}
+
+.sponsored-product-text p {
+	margin-top: 0px;
+	margin-bottom: 0px;
+	margin-left: 0px;
+	margin-right: 0px;
+}
+
+.sponsored-by-text{
+    width: 230px;
+    height: 105px;
+    position: relative;
+    top: 25px;
+}
+
+.games-logo{
+    width: 457px;
+    height: 144px;
+    position: relative;
+    margin: auto;
+    left: -35px;
+    margin-top: 35px;
+}
+
+/* Header */
+.header {
+    height: 66px;
+    width: 100%;
+    min-width: 750px;
+    overflow: hidden;
+    position: fixed;
+    background-color: #5e9eb2;
+    background-color: rgba(0,0,0,0.35);
+    color: white;
+    font-size: 14px;
+    z-index: 200;
+}
+
+
+
+
+
+/* Item Section */
+
+.prizes-container, .related-items-container {
+	width: 368px;
+	height: 257px; /* height of Prizes and Gear backgrounds */
+	position: absolute;
+}
+
+/* Offset from left */
+
+.prizes-container {
+	left: 0px;
+}
+
+.related-items-container {
+	left: 0px;
+}
+
+.pager-container {
+    position: relative !important;
+    width: 100% !important;
+}
+
+
+
+.related-items-container .pager-container {
+    position: relative;
+    width: 100%;
+	/*height: 160px;*/
+}
+
+.item-container .name a {
+	font-size: 18px;
+	font-weight: bold !important;
+	line-height: 1.1em;
+}
+
+
+.related-items-container .pager-container .item-container {
+    /*height: 300px;*/
+}
+
+    .related-items-container .pager-container .item-container .name {
+        position: relative;
+        line-height: 1em;
+    }
+
+        .related-items-container .pager-container .item-container .name a {
+            color: #000;
+			font-weight: bold;
+        }
+
+.buy-link:hover {
+    background-color: #05bb65;
+    cursor: pointer;
+}
+.buy-link {
+    color: #fff;
+    font-size: 16px;
+    line-height: 1em;
+    border-radius: 5px;
+    background-color: #00b259;
+    width: 110px;
+    height: 45px;
+    position: relative;
+    top: -8px;
+    text-align: center;
+    line-height: 45px;
+    font-weight: bold;
+}
+
+.pager-container .item-container {
+    width: 110px;
+    float: left;
+}
+
+    .pager-container .item-container img {
+        height: 110px;
+        width: 110px;
+    }
+
+    .pager-container .item-container .name {
+        text-align: center;
+        font-weight: bold;
+        /* line-height: 4em; */
+        margin: 3px 0;
+        width: 100%;
+        overflow: hidden;
+		text-transform: uppercase;
+    }
+
+        .pager-container .item-container .name a {
+            color: #000;
+			font-weight: bold;
+        }
+
+
+            .pager-container .item-container .name a:hover {
+                text-decoration: none;
+                cursor: default;
+            }
+
+
+/* Related Items */
+
+.item-container {
+	margin: 15px 15px 15px 15px !important;
+ }
+
+ .item-container .roblox-item-image img {
+	/* background-color: white */
+ }
+ 
+ .pager-container .item-container .name {
+	height: auto;
+ }
+
+ .buy-link {
+	display: none;
+ }
+
+/* Game Thumbnails and Descriptions */
+
+/* debug */
+
+/*
+
+.featured-game .thumbnail, .user-profile {
+	background-color: blue;
+	opacity: 0.5;
+}
+.featured-game .description {
+	background-color: purple;
+	opacity: 0.5;
+}
+
+.featured-game .item-link {
+	background-color: purple;
+	opacity: 0.5;
+}
+
+*/
+
+
+
+.featured-game {
+	display: inline-block;
+	position: relative;
+	width: 100%;
+	
+	/* 925px by 225px */
+	
+	padding-top: 0px;
+    padding-bottom: 0px;
+}
+
+.featured-game .thumbnail {
+	/*
+    max-width: 292px;
+    max-height: 164px;
+    width: 100%;
+    padding-bottom: 56.25%;
+	*/
+    position: relative;
+    /*background-position: right;*/
+    background-repeat: no-repeat;
+    background-size: contain;
+
+    margin-left: auto;
+    margin-right: auto;
+    background-position: center center;
+}
+
+.featured-game .item-link {
+	z-index: 2;
+	left: 10px;
+	top: 5px;
+
+	width: 180px; /* 170px */
+	height: 180px;
+	position: relative;
+
+	background-position: center;
+    background-repeat: no-repeat;
+}
+
+.featured-game .description {
+	padding-top: 10px;
+    position: relative;
+    color: white;
+    font-size: 16px;
+    font-weight: normal;
+    line-height: 1.5em;
+    text-align: left;
+    right: 0px;
+}
+
+.featured-game .thumbnail-holder {
+	height: 0px;
+}
+
+.featured-game .title-image {
+	height: 16px;
+	width: auto;
+
+	background-repeat: no-repeat;
+}
+
+.featured-game .objective-text {
+	margin: 0px;
+
+	font-size: 16px;
+    color: white;
+    position: relative;
+	left: 9px;
+    top: 4px;
+	text-align: left;
+}
+
+.featured-game .title-and-text {
+	padding-left: 42px;
+    padding-right: 35px;
+}
+
+
+/* For some reason the Item Section .js adds a 99px high span to the body but doesn't remove it */
+body > span {
+	display: none !important;
+}
+
+/* Stuff to override the ItemSectionTemplate.css */
+
+
+/* Arrow Buttons */
+
+.arrow-prev, .arrow-prev.disabled:hover,
+.arrow-next, .arrow-next.disabled:hover {
+    height: 56px;
+    width: 56px;
+    float: left;
+    position: absolute !important;
+    cursor: pointer;
+	margin: 0px;
+	padding: 0px;
+	margin-top: 12px;
+}
+
+
+.arrow-next, .arrow-prev {
+	/* distance from top of arrows */
+	/* top: 64px !important; */
+	
+	/* put buttons on top of everything else */
+	z-index: 100;
+}
+
+.arrow-prev,
+.arrow-prev.disabled:hover {
+	margin-right: 0px;
+	left: -51px;
+}
+
+.arrow-next,
+.arrow-next.disabled:hover {
+	margin-left: 0px;
+	right: -37px;
+}
+
+.arrow-prev.disabled:hover, .arrow-next.disabled:hover {
+	cursor: default;
+}
+
+
+
+.arrow-prev, .arrow-prev.disabled:hover {
+	background-position: top left;
+}
+
+.arrow-prev:hover {
+	background-position: bottom left;
+}
+
+.arrow-next, .arrow-next.disabled:hover {
+    background-position: 100% -3%;
+}
+
+.arrow-next:hover {
+	background-position: 100% 96%;
+}
+
+
+/* RESPONSIVE */
+#SponsoredPageContent {
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.content-inner {
+	position: relative !important;
+	/* Move down so title fits */
+	margin-top: 60px;
+}
+
+.main-logo {
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    margin: auto;
+	
+    width: 523px;
+    height: 215px;
+}
+
+.grey-back {
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    /* Background has a shadow so we need that not to count */
+    padding-right: 10px;
+}
+
+/* Image headers */
+.image-header {
+	float: left;
+}
+
+/* Tweaks to make page look like background */
+#SponsoredPageContent {
+	margin-top: 75px;
+}
+
+/* Override LeanBaseStyle */
+#TopLeftNavLinks li a {
+	color: white;
+	text-decoration: none;
+}
+
+/* Spacing above and below elements */
+.about-header {
+    margin-top: 40px;
+}
+
+.play-header {
+	margin-top: 115px;
+    margin-left: -12px;
+}
+
+
+/* Make anchors responsive */
+#SponsoredPageContent a[id*='Target'] {
+	position: relative !important;
+}
+
+/* Make divs stack */
+#SponsoredPageContent > div {
+	position: relative !important;
+	clear: both;
+}
+
+/* Add purple back to content-outer */
+.content-outer {	
+    float: left;
+    width: 280px !important;
+	/* center */
+	margin-left: auto;
+	margin-right: auto;
+	float: none !important;
+}
+
+.prizes-container, .related-items-container {
+	background-repeat: no-repeat;
+	background-size: 100% 100%;
+}
+
+.egg-logo {
+	background-size: cover;
+}
+
+
+.prizes-container {
+    float:left;
+    left: 90px;
+    top: -5px;
+}
+
+.related-items-container {
+    float:left;
+    left: 160px;
+    top: -5px;
+}
+
+.game-holder {
+    position: relative;
+    margin: auto;
+    margin-top: 50px;
+}
+
+#game-rocitizens {
+    width: 1011px;
+    height: 344px;
+    right: 6px;
+}
+
+
+#image-rocitizens {
+    width: 246px;
+    height: 138px;
+    position: relative;
+    margin: auto;
+    left: 365px;
+    top: -35px;
+}
+
+#game-roblox-highschool {
+    width: 1021px;
+    height: 354px;
+    right: -10px;
+}
+
+#image-roblox-highschool{
+    width: 246px;
+    height: 138px;
+    position: relative;
+    margin: auto;
+    left: -360px;
+    top: -10px;
+}
+
+#game-hide-and-seek-extreme{
+    width: 1049;
+    height: 336px;
+    right: 50px;
+}
+
+#image-hide-and-seek-extreme{
+    width: 246px;
+    height: 138px;
+    position: relative;
+    margin: auto;
+    left: 380px;
+    top: 15px;
+}
+
+.description{
+    position: relative;
+    margin: auto;
+    width: 450px;
+    top: 110px;
+    font-size: 18px;
+    text-align: left;
+    left: 8px;
+    font-weight: bold;
+}
+
+.game-holder .featured-game {
+	min-width: 925px;
+}
+
+.featured-game .description {
+	padding-left: 20px;
+}
+
+.watch-header {
+	margin-top: 27px;
+    margin-left: -10px;
+}
+
+.sponsored-youtube-video {
+	z-index: 10;
+}
+
+.video-back {
+	z-index: 2;
+	pointer-events: none;
+	position: absolute;
+	width: 967px;
+    height: 656px;
+    margin-top: -135px;
+    margin-left: -64px;
+}
+
+/* Tablet BG */
+@media (min-width: 320px) and (max-width: 768px) {
+	#SponsoredPage {
+		background-image: url(//images.rbxcdn.com/d6de5b5eedcde8ce792200c099b45b24) !important;
+		min-height: 100%;
+	}
+}
+
+/* Tablet */
+
+@media (min-width: 768px) and (max-width: 999px) {
+	.finding-dory-logo {
+		width: 571px;
+		height: 271px;
+		background-image: url(//images.rbxcdn.com/f821dcdd7ffd32a0b07b5ee9cd4dcf49) !important;
+		margin-left: 60px;
+	}
+	
+	.sponsored-product-text {
+		background-image: url(//images.rbxcdn.com/c31a8986239cb40c6435ea4538dbad37) !important;
+        width: 665px;
+        height: 160px;
+	}
+	
+    .sponsored-product-text {
+        font-size: 22px;
+		font-weight: 600;
+		line-height: 1.2em;
+		padding: 0px;
+		margin: 0px;
+		position: relative;
+		margin-left: auto;
+		margin-right: auto;
+		
+		margin-top: 16px;
+		left: -8px;
+	}
+	
+	.sponsored-product-text p {
+		margin-left: 30px;
+		margin-right: 30px;
+        padding-top: 18px;
+	}
+	
+	.arrow-next, .arrow-prev {
+		top: 84px !important;
+	}
+	
+	.related-items-container {
+		background-image: url(//images.rbxcdn.com/34dbf89b2ece05bc1f383680477888fa) !important;
+        width: 352px;
+        height: 220px;
+		
+	    margin-left: auto;
+		margin-right: auto;
+		position: relative;
+		margin-top: 40px;
+        left: 50px;
+        display: inline-flex;
+		
+	}
+    
+    .prizes-container {
+		background-image: url(//images.rbxcdn.com/bf2f030260c66283c96ecf8b8f0154bd) !important;
+        width: 352px;
+        height: 220px;
+		
+	    margin-left: auto;
+		margin-right: auto;
+		position: relative;
+		margin-top: 40px;
+        left: 0;
+        display: inline-flex;
+		
+	}
+    
+    #tablet{
+        display:none;
+    }
+    
+    .sponsored-by-text{
+        top: 0;
+    }
+    
+    .description {
+        width: 390px;
+        left: -100px;
+    }
+	
+    #game-rocitizens{
+        background-image: url(//images.rbxcdn.com/c82a369c10f2dced75b93517d5e7d94b) !important;
+        width: 736px;
+        height: 419px;
+        right: -12px;
+        display: none;
+    }
+    
+    #image-rocitizens{
+        left: 220px;
+        top: -65px;
+    }
+    
+    #game-roblox-highschool{
+        background-image: url(//images.rbxcdn.com/65687035deb18c23ea88eae0bbc55f3a) !important;
+        width: 736px;
+        height: 429px;
+    }
+    
+    #game-roblox-highschool .description{
+        left: 115px;
+    }
+    
+    #image-roblox-highschool{
+        left: -225px;
+        top: -20px;
+    }
+    
+    #game-hide-and-seek-extreme{
+        background-image: url(//images.rbxcdn.com/7613d17647ed984654127272ba18f7f4) !important;
+        width: 736px;
+        height: 464px;
+        right: -12px;
+    }
+    
+    #image-hide-and-seek-extreme{
+        left: 220px;
+        top: 10px;
+    }
+    
+    
+	.related-items-container .pager-container .item-container {
+        width: 110px;
+		margin: 15px 18px 15px 18px !important
+	}
+	
+	.pager-container .item-container img {
+        width: 110px;
+        height: 110px;
+	}
+	
+	.pager-container .item-container .name {
+		width: 110px;
+	}
+	
+	.item-container .name a {
+		font-size: 16px;
+	}
+	
+	.content-outer {
+        width: 150px !important;
+	}
+
+	#SponsoredPageContent {
+		width: 760px;
+	}
+	
+	.play-header {
+	    width: 150px;
+	    margin-top: 226px;
+	    margin-left: 20px;
+	}
+	
+	.main-logo {
+		width: 643px;
+		height: 208px;
+	}
+
+	#TopLeftNavLinks li a {
+		font-size: 14px;
+	}
+
+	
+	.arrow-prev {
+		left: 12px !important;
+	}
+	
+	.arrow-next {
+		right: 12px !important;
+	}
+
+	.watch-header {
+		margin-top: 50px;
+		margin-left: 20px;
+		margin-bottom: 20px;
+	}
+
+
+
+	.featured-game .description {
+		line-height: 1.3em;
+		font-size: 19px;
+		padding-top: 35px;
+		padding-left: 10px;
+
+		margin-top: 70px;
+	}
+
+	.featured-game .objective-text {
+		display: none;
+	}
+	
+	.game-holder {
+		background-size: contain;
+	}
+	
+	.featured-game .title-image {
+		display: none;
+	}
+
+	
+	.game-holder .featured-game {
+		min-width: 694px;
+	}
+
+	.sponsored-youtube-video {
+		position: relative;
+	    margin-left: auto;
+	    margin-right: auto;
+	    left: 0px;
+	    top: 40px;
+	}
+
+	.video-back {
+	    margin-left: -160px;
+    	margin-top: -468px;
+	}
+
+	.game-holder, .featured-game {
+		width: 742px;
+		height: 379px;
+	}
+
+	.featured-game .thumbnail {
+		width: 340px;
+		height: 192px;
+
+	    margin-top: 15px;
+    	margin-left: 15px;
+	}
+
+	.featured-game .objectives {
+	    position: absolute;
+
+		right: 180px;
+		bottom: 10px;
+
+	    display: inline-block;
+	    white-space: nowrap;
+	}
+
+	.featured-game .item-link {
+	    width: 150px;
+	    height: 150px;
+	    position: relative;
+	    display: inline-block;
+
+	    margin-right: 20px;
+	}
+}
+
+
+/* Phone */
+@media (max-width: 767px) {
+	.game-holder .featured-game {
+		min-width: 0px;
+	}
+
+	.featured-game .title-image {
+		display: none;
+	}
+
+	.featured-game .description {
+		margin-top: 30px;
+
+		font-size: 12px;
+		line-height: 1.2em;
+
+		padding-left: 0px;
+		padding-right: 0px;
+		padding-top: 3px;
+	}
+	
+	.featured-game .objective-text {
+		display: block;
+		margin-top: 25px;
+		font-size: 12px;
+		margin-bottom: -10px;
+	}
+
+	.featured-game .thumbnail {
+	    position: absolute;
+	    right: 12px;
+	    top: 6px;
+
+		width: 130px;
+	    height: 70px;
+	    padding-bottom: 0px;
+	}
+
+	#SponsoredPage .header {
+		text-align: left;
+	}
+
+	#TopLeftNav {
+		float: left;
+	}
+
+	#TopLeftNavLinks li a {
+		font-size: 12px;
+	}
+
+	#TopLeftNavLinks {
+		padding-left: 0px;
+	}
+
+	#SponsoredPage .rLogo {
+		float: left;
+	}
+
+	.watch-header {
+		margin-left: 20px;
+	}
+
+	.image-header {
+		height: 18px;
+    	background-size: cover;
+	}
+
+	.sponsored-youtube-video {
+		width: 300px;
+		height: 164px;
+		position: relative;
+	    margin-left: auto;
+	    margin-right: auto;
+	    left: 0px;
+	    top: 40px;
+	}
+
+   #SponsoredPageContent {
+	   width: 320px;
+	}
+	
+	.main-logo {
+	    width: 294px;
+	    height: 95px;
+	}
+    
+    .sponsored-by-text{
+        width: 115px;
+        height: 52px;
+        background-size: 100% 100%;
+        margin-left: -36px;
+    }
+	
+	.finding-dory-logo {
+        width: 286px;
+        height: 136px;
+		background-size: 100% 100%;
+		margin: auto;
+		position: relative;
+		margin-top: -12px;
+        margin-left: 36px;
+	}
+
+	.sponsored-product-text {
+		background-image: url(//images.rbxcdn.com/753a9c04e4e7087bf1463f924f9081f8) !important;
+	
+		width: 375px;
+		height: 158px;
+		margin: 0px;
+		padding: 0px;
+		position: relative;
+		background-size: 100% 100%;
+		margin-left: -12px;
+	
+		font-size: 14px;
+		line-height: 0.95em;
+		
+		margin-top: 30px;
+	}
+	
+	.sponsored-product-text p {
+		margin-left: 30px;
+		margin-right: 30px;
+		position: relative;
+		display: inline-block;
+		margin-top: 30px;
+        font-size: 16px;
+	}
+	
+	/* Item section */
+	
+	#SponsoredPageContent .arrow-prev, #SponsoredPageContent .arrow-next {
+        width: 30px;
+        height: 28px;
+        background-size: 59px;
+        margin-top: 45px;
+	}
+	
+	.pager-container {
+		margin-top: 0px;
+	}
+	
+	.pager-container .content-outer {
+		width: 350px; !important;
+	}
+
+	.pager-container .item-container {
+		width: 60px;
+		height: 90px;
+	}
+
+	.pager-container .item-container img {
+		width: 60px;
+		height: 60px;
+	}
+
+	.pager-container .item-container .name {
+        display:none;
+	}
+
+	.pager-container .item-container .name a {
+		font-size: 9px;
+	}
+    
+    .content-outer {
+        width: 60px !important;
+    }
+    .content-inner {
+        margin-top: 24px;
+    }
+
+    .related-items-container, .prizes-container {
+        width: 147px;
+        height: 91px;
+		background-size: 100% 100%;
+		
+		margin-top: 20px;
+	}
+    .prizes-container {
+        background-image: url(//images.rbxcdn.com/c93d81a61c8625dbecede473bca83ad6) !important;
+        left: 15px;
+    }
+    
+    .related-items-container {
+        background-image: url(//images.rbxcdn.com/49bb89ac85201fcabe1e014604538dea) !important;
+        left: 170px;
+    }
+    
+    #tablet{
+        display:none;
+    }
+    
+    .games-logo{
+        width:183px;
+        height:58px;
+        background-size: 100% 100%;
+        margin-top: 180px;
+        left: 5px;
+    }
+    
+  .sponsored-by-text{
+        top: 0;
+    }
+    
+    .description {
+        width: 215px;
+        left: -71px;
+        font-size:12px;
+        top: 45px;
+    }
+	
+    #game-rocitizens{
+        background-image: url(//images.rbxcdn.com/17ef8a99ca918750cb43137698192dbb) !important;
+        width: 385px;
+        height: 218px;
+        right: 30px;
+        display:none;
+    }
+    
+    #image-rocitizens{
+        width: 140px;
+        height: 79px;
+        left: 108px;
+        top: -90px;
+        background-size: 100%;
+    }
+    
+    #game-roblox-highschool{
+        background-image: url(//images.rbxcdn.com/c6413b69e46f39eb99cb386b972b47ea) !important;
+        width: 385px;
+        height: 226px;
+        right: 30px;
+    }
+    
+    #image-roblox-highschool{
+        width: 140px;
+        height: 79px;
+        left: -110px;
+        top: -45px;
+        background-size: 100%;
+    }
+    
+    #game-roblox-highschool .description{
+        left: 75px;
+    }
+    
+    #game-hide-and-seek-extreme{
+        background-image: url(//images.rbxcdn.com/79f1eefde0a8fb92ddec6dc582fee836) !important;
+        width: 385px;
+        height: 218px;
+        right: 30px;
+    }
+    
+    #image-hide-and-seek-extreme{
+        width: 140px;
+        height: 79px;
+        left: 108px;
+        top: -35px;
+        background-size: 100%;
+    }
+
+	.arrow-prev {
+		left: 10px !important;
+	}
+
+	.arrow-next {
+		right: 10px !important;
+	}
+	
+	.arrow-next, .arrow-prev {
+		top: -4px !important;
+		z-index: 100;
+		background-size: 110px;
+	}
+	
+	.play-header {
+		width: 67px;
+		height: 33px;
+
+		margin-top: 90px;
+		margin-left: 30px;
+		margin-bottom: 20px;
+	}
+
+
+	.featured-game .title-and-text {
+		padding-left: 10px;
+    	padding-right: 5px;
+	}
+
+	.pager-container {
+		height: 23px;
+		background-size: contain; /* scale it down */
+	}
+
+	.item-container {
+		margin: 2px 2px 2px 2px !important;
+	}
+	
+
+ }
+ 
+ /* Phone BG */
+ @media (max-width: 414px) {
+	#SponsoredPage {
+		background-image: url(//images.rbxcdn.com/7e7c135a5f21092ad480199dd2826eeb) !important;
+		min-height: 972px;
+	}
+}
+ 
+ /* Smaller than Desktop */
+@media (max-width: 999px) {
+  .bannerAd, .rectangleAd {
+	  display: none;
+  }
+}
+ 
+ /* Desktop/Computer */
+@media (min-width: 1000px) {
+
+
+	.play-header {
+	    margin-top: 112px;
+    	margin-left: 20px;
+	}
+
+	#SponsoredPage {
+		/* background height */
+	    min-height: 1680px;
+	}
+
+	.featured-game .title-image {
+		display: none;
+	}
+
+	.featured-game .description {
+		padding-left: 40px;
+		padding-top: 10px;
+		padding-right: 0px;
+
+		line-height: 1.25em;
+		font-size: 18px;
+	}
+
+	.featured-game .title-and-text {
+	   padding-left: 0px;
+	   padding-right: 0px;
+	}
+
+	.featured-game .thumbnail {
+		width: 292px;
+		height: 164px;
+		
+		position: absolute;
+	    top: 9px;
+		left: 6px;
+	}
+
+	.sponsored-product-text {
+        width: 815px;
+        height: 196px;
+		
+		font-size: 22px;
+		font-weight: 600;
+		line-height: 1.4em;
+
+		padding: 0px;
+		margin: 0px;
+		
+		position: relative;
+		margin-left: auto;
+		margin-right: auto;
+		
+		left: 39px; /* weird center */
+		margin-top: 12px;
+	}
+	
+	.sponsored-product-text p {
+		margin-left: 30px;
+		margin-right: 30px;
+		padding-top: 55px;
+	}
+   
+	#SponsoredPageContent {
+	 width: 970px;
+	}
+
+	.logo-holder {
+		display: inline-block;
+		margin-left: 0px;
+		margin-top: 15px;
+	}
+
+  	.main-logo {
+		width: 722px;
+		height: 234px;
+	}
+
+	.sponsored-icon {
+	    width: 467px;
+	    height: 131px;
+	    margin-left: 16px;
+	    margin-top: 7px;
+	}
+
+  	.related-items-container, .prizes-container {
+        width: 399px;
+        height: 249px;
+	    margin-left: auto;
+		margin-right: auto;
+		position: relative;
+		margin-top: 40px;
+        display:inline-flex;
+		
+	}
+	
+	.arrow-prev {
+		left: 12px !important;
+	}
+	
+	.arrow-next {
+		right: 12px !important;
+	}
+	
+	.finding-dory-logo {
+        width: 571;
+        height: 271;
+		position: relative;
+		margin: auto;
+		margin-top: -100px;
+	}
+}

@@ -1,0 +1,794 @@
+/* line 1, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/imports/_template.scss */
+#BodyWrapper, #RepositionBody, #Body {
+  width: 100% !important;
+  padding: 0; }
+
+/* line 6, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/imports/_template.scss */
+#SponsoredPage {
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-attachment: scroll;
+  min-height: 3398px;
+  width: 100%;
+  text-align: center;
+  margin: 0 auto;
+  overflow: hidden; }
+
+/* line 17, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/imports/_template.scss */
+.header {
+  height: 66px;
+  width: 100%;
+  min-width: 750px;
+  overflow: hidden;
+  position: fixed;
+  background-color: #5e9eb2;
+  background-color: rgba(0, 0, 0, 0.35);
+  color: white;
+  font-size: 14px;
+  z-index: 200; }
+
+/* line 30, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/imports/_template.scss */
+.headerLeft {
+  float: left;
+  width: 50%;
+  text-align: center;
+  padding: 12px;
+  font-weight: 400; }
+
+/* line 38, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/imports/_template.scss */
+.headerLeft > .rlogo {
+  width: 36px;
+  height: 36px;
+  margin-top: 3px;
+  margin-left: 20%; }
+
+/* line 45, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/imports/_template.scss */
+.headerLeft > div {
+  display: inline-block;
+  vertical-align: top;
+  margin-top: 10px; }
+
+/* line 51, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/imports/_template.scss */
+.coverSprite {
+  background-repeat: no-repeat;
+  background-image: url("http://images.rbxcdn.com/20e7d1543d2c5caf201184d86530fc35.png"); }
+
+/* line 56, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/imports/_template.scss */
+.coverSprite-transitional {
+  background-repeat: no-repeat;
+  background-image: url("../../../images/Logo/logo_R.svg");
+  background-size: 36px; }
+
+/* line 62, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/imports/_template.scss */
+.logo-link {
+  display: block;
+  width: 37px;
+  height: 37px;
+  margin: 0 !important; }
+
+/* line 69, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/imports/_template.scss */
+#TopLeftNav {
+  padding-top: 5px;
+  display: inline-block; }
+
+/* line 74, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/imports/_template.scss */
+#TopLeftNavLinks {
+  margin: 0 auto;
+  list-style: none;
+  position: relative; }
+
+/* line 80, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/imports/_template.scss */
+#TopLeftNavLinks li {
+  display: inline-block; }
+
+/* line 84, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/imports/_template.scss */
+li {
+  list-style: none; }
+
+/* line 88, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/imports/_template.scss */
+#TopLeftNavLinks li a {
+  display: block;
+  float: left; }
+
+/* line 93, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/imports/_template.scss */
+.header a {
+  font-size: 18px;
+  color: white;
+  margin-left: 25px;
+  margin-top: 2px; }
+
+/* line 100, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/imports/_template.scss */
+.headerLeft > .rlogo {
+  margin-left: 0 !important; }
+
+/* line 104, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/imports/_template.scss */
+a:link, a:visited, a:active {
+  text-decoration: none; }
+
+/* line 108, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/imports/_template.scss */
+#magic-line {
+  position: absolute;
+  left: 0;
+  width: 75px;
+  height: 2px;
+  background: #fff;
+  top: 30px; }
+
+/* line 1, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/imports/_fixes.scss */
+.rlogo {
+  background-image: url("http://roblox.com/images/Logo/logo_R.svg"); }
+
+/* line 5, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/imports/_fixes.scss */
+#BodyWrapper, #RepositionBody, #Body {
+  margin-bottom: -18px; }
+
+@media (max-width: 945px) {
+  /* line 10, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/imports/_fixes.scss */
+  .bannerAd, .rectangleAd {
+    display: none; } }
+
+/* line 16, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/imports/_fixes.scss */
+.arrow-prev, .arrow-prev.disabled:hover,
+.arrow-next, .arrow-next.disabled:hover {
+  height: 57px;
+  width: 57px;
+  float: left;
+  position: absolute !important;
+  cursor: pointer;
+  margin: 0px;
+  padding: 0px;
+  margin-top: 0px; }
+
+/* line 27, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/imports/_fixes.scss */
+.arrow-next, .arrow-prev {
+  /* distance from top of arrows */
+  top: 64px !important;
+  /* put buttons on top of everything else */
+  z-index: 100; }
+
+/* line 36, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/imports/_fixes.scss */
+.arrow-prev,
+.arrow-prev.disabled:hover {
+  margin-right: 0px;
+  left: -51px; }
+
+/* line 42, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/imports/_fixes.scss */
+.arrow-next,
+.arrow-next.disabled:hover {
+  margin-left: 0px;
+  right: -37px; }
+
+/* line 47, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/imports/_fixes.scss */
+.arrow-prev.disabled:hover, .arrow-next.disabled:hover {
+  cursor: default; }
+
+/* line 53, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/imports/_fixes.scss */
+.arrow-prev, .arrow-prev.disabled:hover {
+  background-position: top left; }
+
+/* line 57, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/imports/_fixes.scss */
+.arrow-prev:hover {
+  background-position: bottom left; }
+
+/* line 61, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/imports/_fixes.scss */
+.arrow-next, .arrow-next.disabled:hover {
+  background-position: top right; }
+
+/* line 65, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/imports/_fixes.scss */
+.arrow-next:hover {
+  background-position: bottom right; }
+
+/*
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+*/
+/* START - SASS VARIABLES */
+/* Background Images */
+/* END - SASS VARIABLES */
+/*
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+*/
+/* START - MAIN */
+/* line 100, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+#SponsoredPage {
+  position: absolute;
+  background-position: left;
+  background-size: cover;
+  min-height: 1907px; }
+  @media (min-width: 414px) and (max-width: 768px) {
+    /* line 100, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+    #SponsoredPage {
+      background-image: url("//images.rbxcdn.com/eff17b5f9f039ea75d11323d3ff21e6e") !important; } }
+  @media (max-width: 414px) {
+    /* line 100, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+    #SponsoredPage {
+      background-image: url("//images.rbxcdn.com/105d7b647115c84171068068438a131e") !important; } }
+
+/* line 109, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+.sponsored-product-logo {
+  width: 354px !important;
+  height: 280px !important;
+  position: absolute !important;
+  margin: 0 auto !important;
+  right: 0px !important;
+  left: 0px !important;
+  bottom: 0px !important;
+  top: 70px !important; }
+  @media (min-width: 792px) and (max-width: 1000px) {
+    /* line 109, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+    .sponsored-product-logo {
+      background-size: 324px 256px;
+      position: absolute !important;
+      margin: 0 auto !important;
+      right: 0px !important;
+      left: 0px !important;
+      bottom: 0px !important;
+      top: 21px !important;
+      width: 324px !important;
+      height: 256px !important; } }
+  @media (max-width: 792px) {
+    /* line 109, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+    .sponsored-product-logo {
+      background-size: 186px 147px;
+      position: absolute !important;
+      margin: 0 auto !important;
+      right: 0px !important;
+      left: 0px !important;
+      bottom: 0px !important;
+      top: 16px !important;
+      width: 186px !important;
+      height: 147px !important; } }
+
+/* line 125, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+.sponsored-product-sponsor {
+  width: 220px !important;
+  height: 96px !important;
+  position: absolute !important;
+  margin: 0 auto !important;
+  right: 600px !important;
+  left: 0px !important;
+  bottom: 0px !important;
+  top: 346px !important; }
+  @media (min-width: 792px) and (max-width: 1000px) {
+    /* line 125, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+    .sponsored-product-sponsor {
+      position: absolute !important;
+      margin: 0 auto !important;
+      right: 450px !important;
+      left: 0px !important;
+      bottom: 0px !important;
+      top: 288px !important; } }
+  @media (max-width: 792px) {
+    /* line 125, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+    .sponsored-product-sponsor {
+      background-size: 110px 48px;
+      width: 110px !important;
+      height: 48px !important;
+      position: absolute !important;
+      margin: 0 auto !important;
+      right: 250px !important;
+      left: 0px !important;
+      bottom: 0px !important;
+      top: 9px !important; } }
+
+/* line 139, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+.sponsored-product-text {
+  font-size: 18px;
+  text-align: left;
+  width: 868px !important;
+  height: 139px !important;
+  position: absolute !important;
+  margin: 0 auto !important;
+  right: 0px !important;
+  left: 0px !important;
+  bottom: 0px !important;
+  top: 455px !important; }
+  @media (min-width: 792px) and (max-width: 1000px) {
+    /* line 139, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+    .sponsored-product-text {
+      width: 678px !important;
+      height: 189px !important;
+      position: absolute !important;
+      margin: 0 auto !important;
+      right: 0px !important;
+      left: 0px !important;
+      bottom: 0px !important;
+      top: 395px !important;
+      background-image: url("//images.rbxcdn.com/02dbea9154e4d3bf23ba59c7f5cb22e3") !important; } }
+  @media (max-width: 792px) {
+    /* line 139, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+    .sponsored-product-text {
+      background-image: url("//images.rbxcdn.com/ea4742b7e5b305e70594ea924599b493") !important;
+      width: 384px !important;
+      height: 152px !important;
+      position: absolute !important;
+      margin: 0 auto !important;
+      right: 0px !important;
+      left: 0px !important;
+      bottom: 0px !important;
+      top: 167px !important; } }
+  /* line 155, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+  .sponsored-product-text p {
+    padding-left: 20px;
+    padding-right: 20px; }
+    @media (max-width: 792px) {
+      /* line 155, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+      .sponsored-product-text p {
+        font-size: 14px; } }
+
+/* line 167, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+.prizes-container {
+  width: 368px !important;
+  height: 257px !important;
+  position: absolute !important;
+  margin: 0 auto !important;
+  right: 500px !important;
+  left: 0px !important;
+  bottom: 0px !important;
+  top: 604px !important; }
+  @media (min-width: 792px) and (max-width: 1000px) {
+    /* line 167, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+    .prizes-container {
+      position: absolute !important;
+      margin: 0 auto !important;
+      right: 400px !important;
+      left: 0px !important;
+      bottom: 0px !important;
+      top: 625px !important; }
+      /* line 173, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+      .prizes-container .content-outer {
+        overflow-x: scroll !important; }
+      /* line 176, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+      .prizes-container .arrow-prev, .prizes-container .arrow-next {
+        display: none; } }
+  @media (max-width: 792px) {
+    /* line 167, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+    .prizes-container {
+      background-size: 173px 121px;
+      background-image: url("//images.rbxcdn.com/f3981b1392857a629fc1512681c30626");
+      width: 173px !important;
+      height: 121px !important;
+      position: absolute !important;
+      margin: 0 auto !important;
+      right: 200px !important;
+      left: 0px !important;
+      bottom: 0px !important;
+      top: 320px !important; }
+      /* line 185, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+      .prizes-container .content-outer {
+        overflow-x: scroll !important; }
+      /* line 188, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+      .prizes-container .arrow-prev, .prizes-container .arrow-next {
+        display: none; }
+      /* line 192, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+      .prizes-container .pager-container .content-outer {
+        top: 35px !important;
+        width: 160px !important;
+        height: 73px !important; }
+        /* line 195, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+        .prizes-container .pager-container .content-outer .content-inner {
+          width: 480px !important; }
+          /* line 197, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+          .prizes-container .pager-container .content-outer .content-inner .item-container {
+            width: 70px !important;
+            margin-right: 10px !important; }
+            /* line 200, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+            .prizes-container .pager-container .content-outer .content-inner .item-container img {
+              width: 70px !important;
+              height: 70px !important; }
+            /* line 204, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+            .prizes-container .pager-container .content-outer .content-inner .item-container .name a {
+              display: none; } }
+
+/* line 215, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+.related-items-container {
+  width: 368px !important;
+  height: 257px !important;
+  position: absolute !important;
+  margin: 0 auto !important;
+  right: 0px !important;
+  left: 500px !important;
+  bottom: 0px !important;
+  top: 604px !important; }
+  @media (min-width: 792px) and (max-width: 1000px) {
+    /* line 215, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+    .related-items-container {
+      position: absolute !important;
+      margin: 0 auto !important;
+      right: 0px !important;
+      left: 400px !important;
+      bottom: 0px !important;
+      top: 625px !important; }
+      /* line 221, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+      .related-items-container .content-outer {
+        overflow-x: scroll !important; }
+      /* line 224, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+      .related-items-container .arrow-prev, .related-items-container .arrow-next {
+        display: none; } }
+  @media (max-width: 792px) {
+    /* line 215, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+    .related-items-container {
+      background-size: 173px 121px;
+      background-image: url("//images.rbxcdn.com/f3981b1392857a629fc1512681c30626");
+      width: 173px !important;
+      height: 121px !important;
+      position: absolute !important;
+      margin: 0 auto !important;
+      right: 0px !important;
+      left: 200px !important;
+      bottom: 0px !important;
+      top: 320px !important; }
+      /* line 233, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+      .related-items-container .content-outer {
+        overflow-x: scroll !important; }
+      /* line 236, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+      .related-items-container .arrow-prev, .related-items-container .arrow-next {
+        display: none; }
+      /* line 240, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+      .related-items-container .pager-container .content-outer {
+        top: 35px !important;
+        width: 160px !important;
+        height: 73px !important; }
+        /* line 243, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+        .related-items-container .pager-container .content-outer .content-inner {
+          width: 480px !important; }
+          /* line 245, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+          .related-items-container .pager-container .content-outer .content-inner .item-container {
+            width: 70px !important;
+            margin-right: 10px !important; }
+            /* line 248, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+            .related-items-container .pager-container .content-outer .content-inner .item-container img {
+              width: 70px !important;
+              height: 70px !important; }
+            /* line 252, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+            .related-items-container .pager-container .content-outer .content-inner .item-container .name a {
+              display: none; } }
+
+/* line 264, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+.prizes-text {
+  width: 120px !important;
+  height: 33px !important;
+  position: absolute !important;
+  margin: 0 auto !important;
+  right: 500px !important;
+  left: 0px !important;
+  bottom: 0px !important;
+  top: 624px !important; }
+  @media (min-width: 792px) and (max-width: 1000px) {
+    /* line 264, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+    .prizes-text {
+      position: absolute !important;
+      margin: 0 auto !important;
+      right: 400px !important;
+      left: 0px !important;
+      bottom: 0px !important;
+      top: 642px !important; } }
+  @media (max-width: 792px) {
+    /* line 264, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+    .prizes-text {
+      background-size: 57px 16px;
+      width: 57px !important;
+      height: 16px !important;
+      position: absolute !important;
+      margin: 0 auto !important;
+      right: 200px !important;
+      left: 0px !important;
+      bottom: 0px !important;
+      top: 330px !important; } }
+
+/* line 277, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+.gear-text {
+  width: 104px !important;
+  height: 36px !important;
+  position: absolute !important;
+  margin: 0 auto !important;
+  right: 0px !important;
+  left: 500px !important;
+  bottom: 0px !important;
+  top: 624px !important; }
+  @media (min-width: 792px) and (max-width: 1000px) {
+    /* line 277, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+    .gear-text {
+      position: absolute !important;
+      margin: 0 auto !important;
+      right: 0px !important;
+      left: 400px !important;
+      bottom: 0px !important;
+      top: 642px !important; } }
+  @media (max-width: 792px) {
+    /* line 277, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+    .gear-text {
+      background-size: 50px 17px;
+      width: 50px !important;
+      height: 17px !important;
+      position: absolute !important;
+      margin: 0 auto !important;
+      right: 0px !important;
+      left: 200px !important;
+      bottom: 0px !important;
+      top: 330px !important; } }
+
+/* line 290, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+.play-text {
+  width: 114px !important;
+  height: 40px !important;
+  position: absolute !important;
+  margin: 0 auto !important;
+  right: 800px !important;
+  left: 0px !important;
+  bottom: 0px !important;
+  top: 969px !important; }
+  @media (min-width: 792px) and (max-width: 1000px) {
+    /* line 290, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+    .play-text {
+      position: absolute !important;
+      margin: 0 auto !important;
+      right: 500px !important;
+      left: 0px !important;
+      bottom: 0px !important;
+      top: 1075px !important; } }
+  @media (max-width: 792px) {
+    /* line 290, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+    .play-text {
+      background-size: 76px 27px;
+      width: 76px !important;
+      height: 27px !important;
+      position: absolute !important;
+      margin: 0 auto !important;
+      right: 250px !important;
+      left: 0px !important;
+      bottom: 0px !important;
+      top: 540px !important; } }
+
+/* line 304, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+.game-epic-minigames {
+  width: 932px !important;
+  height: 236px !important;
+  position: absolute !important;
+  margin: 0 auto !important;
+  right: 0px !important;
+  left: 0px !important;
+  bottom: 0px !important;
+  top: 1044px !important; }
+  @media (min-width: 792px) and (max-width: 1000px) {
+    /* line 304, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+    .game-epic-minigames {
+      width: 715px !important;
+      height: 181px !important;
+      position: absolute !important;
+      margin: 0 auto !important;
+      right: 0px !important;
+      left: 0px !important;
+      bottom: 0px !important;
+      top: 1232px !important;
+      background-image: url("//images.rbxcdn.com/13c421aca23ead4be821a471a567d808") !important; } }
+  @media (max-width: 792px) {
+    /* line 304, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+    .game-epic-minigames {
+      width: 388px !important;
+      height: 303px !important;
+      position: absolute !important;
+      margin: 0 auto !important;
+      right: 0px !important;
+      left: 0px !important;
+      bottom: 0px !important;
+      top: 583px !important;
+      background-image: url("//images.rbxcdn.com/ea7ef4bcc4ac61e2de3eaf032b64ac2a") !important; } }
+
+/* line 322, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+.game-blox-hunt {
+  width: 932px !important;
+  height: 235px !important;
+  position: absolute !important;
+  margin: 0 auto !important;
+  right: 0px !important;
+  left: 0px !important;
+  bottom: 0px !important;
+  top: 1313px !important; }
+  @media (min-width: 792px) and (max-width: 1000px) {
+    /* line 322, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+    .game-blox-hunt {
+      width: 725px !important;
+      height: 183px !important;
+      position: absolute !important;
+      margin: 0 auto !important;
+      right: 0px !important;
+      left: 0px !important;
+      bottom: 0px !important;
+      top: 1432px !important;
+      background-image: url("//images.rbxcdn.com/5d62f83b57829b2b3be287ef8a716c99") !important; } }
+  @media (max-width: 792px) {
+    /* line 322, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+    .game-blox-hunt {
+      width: 387px !important;
+      height: 303px !important;
+      position: absolute !important;
+      margin: 0 auto !important;
+      right: 0px !important;
+      left: 0px !important;
+      bottom: 0px !important;
+      top: 894px !important;
+      background-image: url("//images.rbxcdn.com/f9d7a0f8c2efe73e748be80d85235733") !important; } }
+
+/* line 338, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+.game-roblox-summer-camp {
+  width: 932px !important;
+  height: 236px !important;
+  position: absolute !important;
+  margin: 0 auto !important;
+  right: 0px !important;
+  left: 0px !important;
+  bottom: 0px !important;
+  top: 1587px !important; }
+  @media (min-width: 792px) and (max-width: 1000px) {
+    /* line 338, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+    .game-roblox-summer-camp {
+      width: 734px !important;
+      height: 185px !important;
+      position: absolute !important;
+      margin: 0 auto !important;
+      right: 0px !important;
+      left: 0px !important;
+      bottom: 0px !important;
+      top: 1633px !important;
+      background-image: url("//images.rbxcdn.com/353088dbb977a5832300d775a30709d3") !important; } }
+  @media (max-width: 792px) {
+    /* line 338, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+    .game-roblox-summer-camp {
+      width: 388px !important;
+      height: 303px !important;
+      position: absolute !important;
+      margin: 0 auto !important;
+      right: 0px !important;
+      left: 0px !important;
+      bottom: 0px !important;
+      top: 1206px !important;
+      background-image: url("//images.rbxcdn.com/db8b8788fc8fdcd1e1048a6ab0f030ed") !important; } }
+
+/* line 354, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+.game-text {
+  color: #fff;
+  font-size: 18px;
+  position: relative;
+  left: 240px;
+  top: 50px;
+  text-align: left;
+  width: 375px !important;
+  height: 150px !important; }
+  @media (min-width: 792px) and (max-width: 1000px) {
+    /* line 354, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+    .game-text {
+      font-size: 15px;
+      left: 160px;
+      top: 35px;
+      width: 320px !important;
+      height: 150px !important; } }
+  @media (max-width: 792px) {
+    /* line 354, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+    .game-text {
+      font-size: 12px;
+      left: 8px;
+      top: 120px;
+      width: 370px !important;
+      height: 150px !important; } }
+
+/* END - MAIN */
+/*
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+*/
+/* GROSS STUFF */
+/* line 402, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+.pager-container {
+  position: relative !important;
+  width: 100% !important; }
+  /* line 406, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+  .pager-container .content-outer {
+    width: 300px !important;
+    height: 173px !important;
+    position: absolute !important;
+    margin: 0 auto !important;
+    right: 0px !important;
+    left: 0px !important;
+    bottom: 0px !important;
+    top: 50px !important; }
+    /* line 410, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+    .pager-container .content-outer .content-inner {
+      float: left;
+      height: 100% !important; }
+      /* line 413, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+      .pager-container .content-outer .content-inner .item-container {
+        width: 110px !important;
+        margin-right: 60px !important;
+        height: 100% !important; }
+        /* line 417, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+        .pager-container .content-outer .content-inner .item-container img {
+          width: 110px !important;
+          height: 110px !important; }
+        /* line 421, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+        .pager-container .content-outer .content-inner .item-container .name {
+          position: relative;
+          line-height: 1em;
+          text-align: center;
+          font-weight: bold;
+          margin: 3px 0;
+          width: 100%;
+          overflow: hidden;
+          text-transform: uppercase;
+          height: 70px; }
+          /* line 431, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+          .pager-container .content-outer .content-inner .item-container .name a {
+            font-size: 18px;
+            color: white !important;
+            font-weight: bold !important;
+            line-height: 1.1em; }
+        /* line 438, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+        .pager-container .content-outer .content-inner .item-container .buy-link {
+          display: none; }
+
+/* line 446, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+.arrow-prev, .arrow-prev.disabled:hover {
+  left: -50px; }
+
+/* line 451, C:/Users/crobinson/Desktop/SPONSOR/SummerCamp/Web/style.scss */
+.arrow-next, .arrow-next.disabled:hover {
+  right: -50px; }
+
+/* END - GROSS STUFF */
+
+/*# sourceMappingURL=style.css.map */
